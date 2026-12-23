@@ -1,0 +1,24 @@
+body { font-family: system-ui, sans-serif; margin: 0; background: #f4f7f8; color: #1d2b30; }
+main { max-width: 900px; margin: 0 auto; padding: 16px; }
+header { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+header h1 { margin-right: auto; }
+nav, form { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 16px; }
+input, select, button { padding: 8px 10px; border: 1px solid #c5d3d7; border-radius: 6px; font: inherit; }
+button { background: #0f766e; color: white; border-color: #0f766e; cursor: pointer; }
+nav button { background: white; color: #0f766e; }
+nav button.active { background: #0f766e; color: white; }
+table { width: 100%; border-collapse: collapse; background: white; margin-top: 12px; }
+th, td { text-align: left; padding: 8px; border-bottom: 1px solid #e1e9eb; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 12px; }
+.card { background: white; padding: 12px; border-radius: 8px; border-left: 6px solid; display: grid; gap: 8px; }
+.card.available { border-color: #16a34a; }
+.card.occupied { border-color: #dc2626; }
+.card.cleaning { border-color: #d97706; }
+.error, .unassigned { color: #b91c1c; }
+.success, .done { color: #15803d; }
+.login { max-width: 320px; margin-top: 60px; }
+.login form { flex-direction: column; }
+.link { background: none; border: none; color: #0f766e; padding: 0; }
+.chat { background: white; padding: 12px; border-radius: 8px; min-height: 200px; margin-bottom: 12px; }
+.chat p { white-space: pre-line; }
+.chat .you { text-align: right; color: #0f766e; }
