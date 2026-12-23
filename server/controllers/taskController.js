@@ -1,3 +1,4 @@
+const { isOnLeave } = require('../services/allotmentService');
 const Task = require('../models/Task');
 const Room = require('../models/Room');
 const User = require('../models/User');
@@ -22,6 +23,7 @@ const createTask = async (req, res) => {
   if (!(await User.findOne({ _id: assignedTo, role: 'nurse' }))) {
     return fail(res, 404, 'Nurse not found');
   }
+  if (await isOnLeave(assignedTo, date)) return fail(res, 409, 'Nurse is on leave on this date');
   res.status(201).json(await Task.create({ title, room, assignedTo, date }));
 };
 
